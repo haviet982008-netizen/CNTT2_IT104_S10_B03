@@ -1,4 +1,6 @@
+/* Ô Mưa Phùn - kiểu của trang chủ */
 
+/* Bộ nhận diện */
 * {
   box-sizing: border-box;
 }
@@ -19,42 +21,53 @@ h3 {
   color: #1f5f8b;
 }
 
-
+/* Phần 2 - Thanh điều hướng (bài S10-B03) */
 
 .site-header {
+  /* Bố cục */
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   gap: 16px;
+  /* Hộp */
   padding: 16px 24px;
   border-bottom: 1px solid #d3dde6;
+  /* Màu */
   background-color: #ffffff;
 }
 
 .logo {
+  /* Chữ */
   font-family: Quicksand, Arial, sans-serif;
   font-size: 1.5rem;
   font-weight: 700;
   text-decoration: none;
+  /* Màu */
   color: #1f5f8b;
 }
 
 .main-nav ul {
+  /* Bố cục */
   display: flex;
   gap: 16px;
+  /* Hộp */
   margin: 0;
   padding: 0;
+  /* Danh sách */
   list-style: none;
 }
 
 .main-nav a {
+  /* Chữ */
   font-weight: 700;
   text-decoration: none;
+  /* Màu */
   color: #1f5f8b;
 }
 
 .shop-tools {
+  /* Bố cục */
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -62,16 +75,20 @@ h3 {
 }
 
 .search-form {
+  /* Bố cục */
   display: flex;
   align-items: center;
   gap: 8px;
 }
 
 .cart-link {
+  /* Hộp */
   padding: 8px 16px;
   border-radius: 20px;
+  /* Chữ */
   font-weight: 700;
   text-decoration: none;
+  /* Màu */
   color: #1c2a36;
   background-color: #ffd23f;
 }
